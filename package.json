@@ -1,0 +1,28 @@
+{
+  "name": "cognifyz-task8",
+  "version": "1.0.0",
+  "description": "Cognifyz Task 8 - Advanced Server-Side Functionality",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node app.js"
+  },
+  "keywords": [
+    "Node.js",
+    "Express",
+    "Middleware",
+    "Caching",
+    "Background Jobs",
+    "Cognifyz"
+  ],
+  "author": "Konchada Rahul",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.0",
+    "express": "^5.1.0",
+    "morgan": "^1.10.1",
+    "node-cache": "^5.1.2",
+    "node-cron": "^4.2.1"
+  }
+}
